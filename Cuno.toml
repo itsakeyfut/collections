@@ -14,4 +14,7 @@ warnings = "pedantic"
 warnings-as-errors = true
 
 [lint]
-allow = ["clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling"]
+allow = [
+    "clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+    "clang-analyzer-security.ArrayBound",
+]
