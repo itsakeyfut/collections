@@ -1,0 +1,10 @@
+[package]
+name = "collections"
+version = "0.1.0"
+c-std = "c23"
+
+[lib]
+kind = "static"
+
+[toolchain]
+compiler = "clang"
