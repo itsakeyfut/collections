@@ -8,3 +8,10 @@ kind = "static"
 
 [toolchain]
 compiler = "clang"
+
+[build]
+warnings = "pedantic"
+warnings-as-errors = true
+
+[lint]
+allow = ["clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling"]
