@@ -3,7 +3,7 @@
 
 #include <stddef.h>
 
-#define container_of(ptr, type, member)                                                           \
+#define container_of(ptr, type, member)                                                            \
     ((type *)((unsigned char *)(1 ? (ptr) : &((type *)nullptr)->member) - offsetof(type, member)))
 
 #endif
