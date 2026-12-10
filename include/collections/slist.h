@@ -21,6 +21,10 @@ COLLECTIONS_API void slist_init(SList *list);
 [[nodiscard]] COLLECTIONS_API bool slist_contains(const SList *list, const SListNode *node);
 COLLECTIONS_API void slist_push_front(SList *list, SListNode *node);
 [[nodiscard]] COLLECTIONS_API SListNode *slist_pop_front(SList *list);
+COLLECTIONS_API void slist_insert_after(SList *list, SListNode *pos, SListNode *node);
+[[nodiscard]] COLLECTIONS_API SListNode *slist_remove_after(SList *list, SListNode *pos);
+[[nodiscard]] COLLECTIONS_API bool slist_remove(SList *list, SListNode *node);
+COLLECTIONS_API void slist_reverse(SList *list);
 
 #define slist_for_each(it, list) for (SListNode *(it) = (list)->head; (it) != nullptr; (it) = (it)->next)
 
