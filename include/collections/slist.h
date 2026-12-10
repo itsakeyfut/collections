@@ -22,7 +22,7 @@ COLLECTIONS_API void slist_init(SList *list);
 COLLECTIONS_API void slist_push_front(SList *list, SListNode *node);
 [[nodiscard]] COLLECTIONS_API SListNode *slist_pop_front(SList *list);
 
-#define slist_for_each(it, list) for (SListNode *it = (list)->head; it != nullptr; it = it->next)
+#define slist_for_each(it, list) for (SListNode *(it) = (list)->head; (it) != nullptr; (it) = (it)->next)
 
 #ifdef __cplusplus
 }
